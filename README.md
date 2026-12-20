@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Deepankaj 👋
 
-<!--
-**deepankaj-ops/deepankaj-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am a software and technology enthusiast building practical projects and strengthening my Git, GitHub, Docker, Linux, and development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Git and GitHub
+- Docker
+- Linux and WSL
+- Python
+- Data and automation
+
+## Current Focus
+
+- Building portfolio projects
+- Learning professional software development workflows
+- Creating clear technical documentation
+
+## Contact
+
+- GitHub: [@deepankaj-ops](https://github.com/deepankaj-ops)
+- Email: deepankaj076@gmail.com
+
+---
+
+Always learning, building, and improving.
