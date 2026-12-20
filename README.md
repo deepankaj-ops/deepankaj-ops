@@ -1,28 +1,28 @@
 # Hi, I'm Deepankaj 👋
 
-## About Me
+### Data Operations Specialist at 3Wheels AI
 
-I am a software and technology enthusiast building practical projects and strengthening my Git, GitHub, Docker, Linux, and development skills.
+I work in data operations, helping support reliable data workflows and day-to-day operational processes. I'm interested in data quality, process improvement, and practical automation.
 
-## Skills
+## What I Do
+
+- Support data operations and workflow coordination
+- Focus on data quality and consistent processes
+- Document and improve operational workflows
+- Explore tools that make data work more reliable and efficient
+
+## Tools & Learning
 
 - Git and GitHub
 - Docker
 - Linux and WSL
-- Python
-- Data and automation
+- Python and data automation
 
-## Current Focus
-
-- Building portfolio projects
-- Learning professional software development workflows
-- Creating clear technical documentation
-
-## Contact
+## Find Me
 
 - GitHub: [@deepankaj-ops](https://github.com/deepankaj-ops)
-- Email: deepankaj076@gmail.com
+- Email: [deepankaj076@gmail.com](mailto:deepankaj076@gmail.com)
 
 ---
 
-Always learning, building, and improving.
+Interested in building reliable, well-documented data operations.
